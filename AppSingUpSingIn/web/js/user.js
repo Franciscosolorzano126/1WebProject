@@ -3,19 +3,20 @@ class User {
         id,
         firstName,
         lastName,
-        middleIntial,
+        middleInitial,
         street,
         city,
         state,
         zip,
         phone,
         email,
-        password
+        password,
+        rol
     ) {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
-        this.middleIntial = middleIntial;
+        this.middleInitial = middleInitial;
         this.street = street;
         this.city = city;
         this.state = state;
@@ -23,6 +24,7 @@ class User {
         this.phone = phone;
         this.email = email;
         this.password = password;
+        this.rol = rol;
     }
 
     static fromJSON(json) {
@@ -37,7 +39,8 @@ class User {
             json.zip,
             json.phone,
             json.email,
-            json.password
+            json.password,
+            json.rol
         );
     }
 }
