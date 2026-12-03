@@ -27,6 +27,8 @@ public class ApplicationConfig extends jakarta.ws.rs.core.Application {
      * If required, comment out calling this method in getClasses().
      */
     private void addRestResourceClasses(Set<Class<?>> resources) {
+        resources.add(service.MovieFacadeREST.class);
+        resources.add(service.ReviewFacadeREST.class);
         resources.add(service.UserFacadeREST.class);
     }
     
