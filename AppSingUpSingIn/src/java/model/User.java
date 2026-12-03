@@ -4,6 +4,7 @@
  */
 package model;
 
+import jakarta.json.bind.annotation.JsonbTransient;
 import jakarta.persistence.Basic;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
@@ -201,7 +202,6 @@ public class User implements Serializable {
         this.rol = rol;
     }
 
-    @XmlTransient
     public List<Movie> getMovieList() {
         return movieList;
     }
@@ -210,6 +210,7 @@ public class User implements Serializable {
         this.movieList = movieList;
     }
 
+    @JsonbTransient
     @XmlTransient
     public List<Review> getReviewList() {
         return reviewList;

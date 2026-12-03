@@ -4,6 +4,7 @@
  */
 package model;
 
+import jakarta.json.bind.annotation.JsonbTransient;
 import jakarta.persistence.Basic;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -22,6 +23,7 @@ import jakarta.persistence.TemporalType;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import jakarta.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlTransient;
 import java.io.Serializable;
 import java.math.BigDecimal;
 import java.util.Date;
@@ -109,6 +111,8 @@ public class Review implements Serializable {
         this.puntuation = puntuation;
     }
 
+    @JsonbTransient
+    @XmlTransient
     public Movie getIdMovie() {
         return idMovie;
     }
@@ -117,6 +121,8 @@ public class Review implements Serializable {
         this.idMovie = idMovie;
     }
 
+    @JsonbTransient
+    @XmlTransient
     public User getIdUser() {
         return idUser;
     }
@@ -149,5 +155,5 @@ public class Review implements Serializable {
     public String toString() {
         return "model.Review[ id=" + id + " ]";
     }
-    
+
 }
