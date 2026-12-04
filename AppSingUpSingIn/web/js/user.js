@@ -3,7 +3,7 @@ class User {
         id,
         firstName,
         lastName,
-        middleIntial,
+        middleInitial,
         street,
         city,
         state,
@@ -16,7 +16,7 @@ class User {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
-        this.middleIntial = middleIntial;
+        this.middleInitial = middleInitial;
         this.street = street;
         this.city = city;
         this.state = state;
