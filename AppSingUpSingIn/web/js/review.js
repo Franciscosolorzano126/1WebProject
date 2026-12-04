@@ -4,7 +4,7 @@
  */
 
 
-class review{
+class Review{
         constructor(
         id,
         dateTime,
@@ -22,8 +22,9 @@ class review{
     this.id_user = id_user;
     }
     
+   
     static fromJSON(json) {
-        return new review(
+        return new Review(
             json.id,
             json.dateTime,
             json.comentary,
@@ -36,4 +37,4 @@ class review{
     }
 }
 
-export {review};
+export {Review};
