@@ -321,7 +321,7 @@ class SingIn {
 
             // REDIRECCIÓN
             setTimeout(() => {
-                window.location.href = './welcome.html';
+                window.location.href = './movies.html';
             }, 1000);
 
         } catch (error) {
