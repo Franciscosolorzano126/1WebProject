@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>
+   User | Movie Library
+  </title>
+        <link rel="stylesheet" href="/AppSignUpSignIn/css/style.css">
+ </head>
+ <body>
+  <header class="site-header">
+   <a aria-label="Movie Library home" class="brand" href="movies.html">
+    <span aria-hidden="true" class="brand-mark">
+     <svg viewBox="0 0 24 24">
+      <path d="M7 3v18M17 3v18M3 7h4M3 12h4M3 17h4M17 7h4M17 12h4M17 17h4M7 5h10v14H7z">
+      </path>
+     </svg>
+    </span>
+    <span>
+     Movie Library
+    </span>
+   </a>
+   <div class="header-actions">
+    <span class="service-status">
+     <span aria-hidden="true" class="status-dot">
+     </span>
+     Demo version
+    </span>
+    <a aria-label="Go to user profile" class="profile-link" href="user.html">
+     <svg aria-hidden="true" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4">
+      </circle>
+      <path d="M4.5 21a7.5 7.5 0 0 1 15 0">
+      </path>
+     </svg>
+     <span>
+      User
+     </span>
+    </a>
+   </div>
+  </header>
+  <main class="page-shell">
+   <section class="page-intro">
+    <div>
+     <p class="eyebrow">
+      Movie Library
+     </p>
+     <h1>
+      User
+     </h1>
+     <p class="intro-copy">
+      View your personal information and user reviews.
+     </p>
+    </div>
+    <a class="reviews-link back-link" href="movies.html">
+     &larr; Back to Movies
+    </a>
+   </section>
+   <section class="table-card own-profile">
+    <div class="table-card-header">
+     <div>
+      <h2>
+       User information
+      </h2>
+      <p>
+       Example account
+      </p>
+     </div>
+     <a class="reviews-link" href="#user-1">
+      View my reviews &rarr;
+     </a>
+    </div>
+    <div class="table-scroll">
+     <table class="detail-table">
+      <caption>
+       User information
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Field
+        </th>
+        <th scope="col">
+         Value
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td data-label="Field">
+         id
+        </td>
+        <td data-label="Value">
+         1
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         firstName
+        </td>
+        <td data-label="Value">
+         Alex
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         lastName
+        </td>
+        <td data-label="Value">
+         Morgan
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         middleInitial
+        </td>
+        <td data-label="Value">
+         J
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         street
+        </td>
+        <td data-label="Value">
+         12 Example Street
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         city
+        </td>
+        <td data-label="Value">
+         Madrid
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         state
+        </td>
+        <td data-label="Value">
+         Madrid
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         zip
+        </td>
+        <td data-label="Value">
+         28001
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         phone
+        </td>
+        <td data-label="Value">
+         600 000 000
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Field">
+         email
+        </td>
+        <td data-label="Value">
+         alex@example.com
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="table-card user-history" id="user-1">
+    <div class="table-card-header">
+     <div>
+      <h2>
+       Alex Morgan &mdash; Reviews
+      </h2>
+      <p>
+       6 reviews
+      </p>
+     </div>
+    </div>
+    <div class="table-scroll">
+     <table class="reviews-table">
+      <caption>
+       Reviews by Alex Morgan
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Movie
+        </th>
+        <th scope="col">
+         dateTime
+        </th>
+        <th scope="col">
+         comentary
+        </th>
+        <th scope="col">
+         puntuation
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1048">
+          Past Lives
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         A moving story with beautiful performances.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1047">
+          Dune: Part Two
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         Amazing visuals and an incredible soundtrack.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           5
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1046">
+          The Holdovers
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         A funny and heartfelt story.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1045">
+          Anatomy of a Fall
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         A gripping story that keeps you thinking.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1044">
+          Perfect Days
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         A beautiful look at everyday life.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           5
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1043">
+          The Wild Robot
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-08T18:30">
+          2026-12-08 18:30
+         </time>
+        </td>
+        <td data-label="comentary">
+         Wonderful animation and a touching story.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           5
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="table-card user-history" id="user-2">
+    <div class="table-card-header">
+     <div>
+      <h2>
+       Sam Taylor &mdash; Reviews
+      </h2>
+      <p>
+       6 reviews
+      </p>
+     </div>
+    </div>
+    <div class="table-scroll">
+     <table class="reviews-table">
+      <caption>
+       Reviews by Sam Taylor
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Movie
+        </th>
+        <th scope="col">
+         dateTime
+        </th>
+        <th scope="col">
+         comentary
+        </th>
+        <th scope="col">
+         puntuation
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1048">
+          Past Lives
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         A quiet film that stays with you.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1047">
+          Dune: Part Two
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         Great world-building and strong performances.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1046">
+          The Holdovers
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         Excellent characters and a warm atmosphere.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1045">
+          Anatomy of a Fall
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         Great acting and an interesting mystery.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1044">
+          Perfect Days
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         Simple, calm and very moving.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+       <tr>
+        <td data-label="Movie">
+         <a class="user-review-link" href="reviews.html#movie-1043">
+          The Wild Robot
+         </a>
+        </td>
+        <td data-label="dateTime">
+         <time datetime="2026-12-09T19:15">
+          2026-12-09 19:15
+         </time>
+        </td>
+        <td data-label="comentary">
+         A great adventure for the whole family.
+        </td>
+        <td data-label="puntuation">
+         <span class="rating">
+          <strong>
+           4
+          </strong>
+          <small>
+           / 5
+          </small>
+         </span>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <p>
+    Movie Library
+    <span aria-hidden="true">
+     &middot;
+    </span>
+    Static demo
+   </p>
+  </footer>
+ </body>
+</html>
